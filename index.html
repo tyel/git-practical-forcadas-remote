@@ -5,23 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<script>
-    let parag1 = document.getElementById('parag1');
-    const button1 = document.querySelector('btn1');
-    const button2 = document.querySelector ('btn2');
 
-    button1.addEventListener('click', function(){
-        alert("Welcome to IT10")});
-    
-
-    button2.addEventListener('dbclick', function(){
-        parag1.style.color = 'red';
-    });
-
-</script>
 <body>
     <p id="parag1">This is my practical examination</p>
     <button id="btn1">Alert Me</button>
     <button id="btn2">Change Color</button>
 </body>
+<script>
+    let parag1 = document.getElementById('parag1');
+    const button1 = document.querySelector('#btn1');
+    const button2 = document.querySelector ('#btn2');
+
+    button1.addEventListener('click', function(){
+        alert("Welcome to IT10")});
+    
+
+    button2.addEventListener('dblclick', function(){
+        parag1.style.color = 'red';
+    });
+
+</script>
 </html>
